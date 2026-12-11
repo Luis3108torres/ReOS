@@ -1,0 +1,90 @@
+[
+  {
+    "repository": "https://github.com/callstack/agent-device",
+    "commit": "9f854ac0815670b04b88e8a81316d9016fc17648",
+    "upstream_path": "skills",
+    "license": "MIT",
+    "notice": "notices/agent-device.txt",
+    "skills": [
+      "agent-device",
+      "android-emulator",
+      "dogfood",
+      "ios-simulator"
+    ],
+    "packaging": "Skills upstream com escopo ReOS e recursos de apoio"
+  },
+  {
+    "repository": "https://github.com/MarshallBear1/touchbridge-mcp",
+    "commit": "7df9b2706b3985197cbdc4247535cd92d2692212",
+    "upstream_path": null,
+    "license": "MIT",
+    "notice": "notices/touchbridge-mcp.txt",
+    "skills": [
+      "touchbridge-mcp"
+    ],
+    "packaging": "Skill de integração ReOS para MCP externo"
+  },
+  {
+    "repository": "https://github.com/Jakeschincariol/replica-skill",
+    "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+    "upstream_path": ".",
+    "license": "MIT",
+    "notice": "notices/replica-skill.txt",
+    "skills": [
+      "replica-architect",
+      "replica-backend",
+      "replica-brand",
+      "replica-build",
+      "replica-deploy",
+      "replica-design",
+      "replica-diff",
+      "replica-entrepreneur",
+      "replica-launch",
+      "replica-recon",
+      "replica-test"
+    ],
+    "packaging": "Skills upstream com escopo ReOS e recursos de apoio"
+  },
+  {
+    "repository": "https://github.com/vincent-peng/recreate-mobile-ui",
+    "commit": "eb3a9db0217181a1bd66ecf0aaa55276b56ba284",
+    "upstream_path": "SKILL.md",
+    "license": "MIT",
+    "notice": "notices/recreate-mobile-ui.txt",
+    "skills": [
+      "recreate-mobile-ui"
+    ],
+    "packaging": "Skills upstream com escopo ReOS e recursos de apoio"
+  },
+  {
+    "repository": "https://github.com/openai/plugins",
+    "commit": "31d70cc1dabdeb08f4e12e9b2209de4d262e7f96",
+    "upstream_path": "plugins/build-ios-apps/skills",
+    "license": "MIT",
+    "notice": "notices/plugins.txt",
+    "skills": [
+      "ios-app-intents",
+      "ios-debugger-agent",
+      "ios-ettrace-performance",
+      "ios-memgraph-leaks",
+      "ios-simulator-browser",
+      "swiftui-liquid-glass",
+      "swiftui-performance-audit",
+      "swiftui-ui-patterns",
+      "swiftui-view-refactor"
+    ],
+    "packaging": "Skills upstream com escopo ReOS e recursos de apoio"
+  },
+  {
+    "repository": "https://github.com/getsentry/MobileBuildMCP",
+    "commit": "2998ac77ebbca59544e88a27f34bfb830db9d924",
+    "upstream_path": "skills",
+    "license": "MIT",
+    "notice": "notices/MobileBuildMCP.txt",
+    "skills": [
+      "mobilebuildmcp",
+      "mobilebuildmcp-cli"
+    ],
+    "packaging": "Skills upstream com escopo ReOS e recursos de apoio"
+  }
+]

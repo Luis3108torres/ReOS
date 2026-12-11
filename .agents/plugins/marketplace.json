@@ -1,0 +1,17 @@
+{
+  "name": "reos-local",
+  "plugins": [
+    {
+      "name": "reos",
+      "source": {
+        "source": "local",
+        "path": "./plugins/reos"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

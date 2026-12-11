@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aprenda a capturar, implementar e testar um fluxo iOS com o ReOS.">
+  <title>ReOS · Guia de campo para iOS</title>
+  <style>
+    :root { color-scheme: light; --canvas:#f5f9f7; --surface:#fff; --ink:#102b2c; --muted:#3f5759; --line:#c9dcd7; --accent:#046350; --dark:#092e2c; --mint:#a7f3d9; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--canvas); color:var(--ink); font:16px/1.6 system-ui,sans-serif; }
+    a { color:var(--accent); text-underline-offset:.18em; }
+    a:hover { text-decoration-thickness:.16em; }
+    a:focus-visible { outline:3px solid #00775e; outline-offset:5px; border-radius:3px; }
+    .wrap { width:min(1120px, calc(100% - 48px)); margin-inline:auto; }
+    .skip { position:absolute; top:-100px; background:var(--surface); padding:.5rem 1rem; z-index:2; }
+    .skip:focus { top:12px; }
+    header { background:var(--surface); border-bottom:1px solid var(--line); }
+    header .wrap { display:flex; align-items:center; justify-content:space-between; gap:18px; padding-block:18px; }
+    .brand { display:flex; gap:9px; align-items:center; font-size:1.35rem; font-weight:780; letter-spacing:-.05em; text-decoration:none; color:var(--ink); }
+    .brand::before { content:""; width:16px; height:16px; border:3px solid var(--accent); border-radius:5px; transform:rotate(-12deg); }
+    nav { display:flex; flex-wrap:wrap; gap:8px 22px; }
+    nav a { color:var(--ink); font-size:.89rem; font-weight:650; text-decoration:none; }
+    nav a:hover { text-decoration:underline; }
+    h1,h2,h3,p { margin:0; }
+    h1,h2,h3 { line-height:1.08; }
+    .intro { display:grid; grid-template-columns:1.25fr .9fr; gap:clamp(30px,7vw,92px); align-items:center; padding-block:clamp(56px,10vw,125px); }
+    .category { font:650 .78rem/1.3 ui-monospace,monospace; color:var(--accent); letter-spacing:.08em; }
+    h1 { margin:16px 0 20px; font-size:clamp(2.9rem,7vw,5.9rem); font-weight:730; letter-spacing:-.078em; }
+    .intro p { font-size:clamp(1rem,2vw,1.24rem); color:var(--muted); max-width:41ch; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:26px; }
+    .actions a { min-height:44px; display:inline-flex; align-items:center; padding:.62rem 1rem; border-radius:10px; font-weight:700; text-decoration:none; }
+    .actions a:first-child { background:var(--accent); color:white; }
+    .actions a:last-child { border:1px solid var(--line); background:var(--surface); }
+    .actions a:hover { box-shadow:0 0 0 2px var(--accent); }
+    .example { background:var(--dark); padding:clamp(20px,4vw,34px); border-radius:25px; color:#f4fffc; box-shadow:0 16px 42px #153d3322; }
+    .example .category { color:var(--mint); }
+    .example h2 { font-size:clamp(1.6rem,3vw,2.55rem); letter-spacing:-.055em; margin:12px 0 16px; }
+    .example dl { margin:0 0 19px; }
+    .example dl div { display:grid; grid-template-columns:4.8rem 1fr; gap:8px; padding:10px 0; border-top:1px solid #417169; }
+    .example dt { color:var(--mint); font:650 .83rem/1.7 ui-monospace,monospace; }
+    .example dd { margin:0; }
+    .example a { color:var(--mint); }
+    .flow { border-top:1px solid var(--line); padding-block:42px 52px; }
+    .flow h2,.start h2 { font-size:clamp(1.9rem,4vw,3rem); letter-spacing:-.055em; }
+    .flow ol { margin:24px 0 0; padding:0; list-style:none; display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .flow li { background:var(--surface); border:1px solid var(--line); border-radius:15px; padding:19px; }
+    .flow h3 { font-size:1.14rem; margin-bottom:8px; }
+    .flow p,.start p { color:var(--muted); }
+    .start { margin-bottom:48px; background:#e2f2ea; border-radius:20px; padding:clamp(20px,4vw,36px); }
+    .start p { margin-top:12px; }
+    pre { margin:16px 0; padding:15px; background:var(--surface); border:1px solid var(--line); border-radius:12px; white-space:pre-wrap; overflow-wrap:anywhere; }
+    footer { padding:16px 0 38px; color:var(--muted); font-size:.88rem; }
+    @media (max-width:880px) { .flow ol { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:720px) { .intro { grid-template-columns:1fr; } }
+    @media (max-width:400px) { .wrap { width:calc(100% - 32px); } header .wrap { align-items:flex-start; } nav { gap:4px 13px; } .flow ol { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#conteudo">ReOS</a>
+      <nav aria-label="Documentação">
+        <a href="instalacao.md">Instalação</a>
+        <a href="#etapas">Como funciona</a>
+        <a href="../media/README.md">Vídeo</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="conteudo">
+    <section class="intro" aria-labelledby="titulo">
+      <div>
+        <div class="category">iOS / SwiftUI</div>
+        <h1 id="titulo">Da tela ao fluxo testado.</h1>
+        <p>Observe o comportamento de um app iOS. Transforme telas, gestos e estados em requisitos para um projeto nativo em SwiftUI.</p>
+        <div class="actions">
+          <a href="instalacao.md">Instalar no Codex</a>
+          <a href="fluxo.md">Ler o passo a passo</a>
+        </div>
+      </div>
+      <aside class="example" aria-labelledby="painel">
+        <div class="category">EXEMPLO · F01</div>
+        <h2 id="painel">Um gesto, dois estados.</h2>
+        <dl>
+          <div><dt>S03</dt><dd>Painel recolhido</dd></div>
+          <div><dt>Gesto</dt><dd>Deslizar para cima</dd></div>
+          <div><dt>S04</dt><dd>Painel expandido</dd></div>
+        </dl>
+        <a href="exemplo.md">Acompanhar o exemplo completo</a>
+      </aside>
+    </section>
+    <section class="flow" id="etapas" aria-labelledby="titulo-etapas">
+      <h2 id="titulo-etapas">Como o ReOS trabalha</h2>
+      <ol>
+        <li><h3>Observe</h3><p>Registre a tela, o gesto e o estado que aparece em seguida.</p></li>
+        <li><h3>Especifique</h3><p>Vincule as capturas ao requisito, à rota e ao estado esperado.</p></li>
+        <li><h3>Implemente</h3><p>Construa o fluxo em SwiftUI com controles nativos e dados de teste.</p></li>
+        <li><h3>Valide</h3><p>Repita o gesto no Simulator e verifique o estado final.</p></li>
+      </ol>
+    </section>
+    <section class="start" aria-labelledby="titulo-prompt">
+      <h2 id="titulo-prompt">Peça um fluxo ao Codex</h2>
+      <pre><code>Use o ReOS para documentar o gesto que expande um painel.
+Registre a tela antes e depois e escreva um plano para implementar
+e testar esse fluxo no meu projeto SwiftUI.</code></pre>
+      <p><a href="../plugins/reos/skills/reos/references/inventario.md">Consultar o inventário de skills</a></p>
+    </section>
+  </main>
+  <footer class="wrap">ReOS 1.0.0 · <a href="https://rea.tools/">Referência editorial REA</a></footer>
+</body>
+</html>

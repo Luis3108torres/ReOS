@@ -1,0 +1,237 @@
+{
+  "name": "ReOS-Vertical",
+  "format": "9:16",
+  "theme": "night",
+  "bg": "plain",
+  "colors": {
+    "bg": "#071218",
+    "ink": "#f4fffd",
+    "accent": "#9bf6db",
+    "hi": "#04775f",
+    "card": "#10272c"
+  },
+  "character": "none",
+  "caption_words": 7,
+  "caption_y": 1390,
+  "hero_scale": 1.07,
+  "voice": {
+    "name": "pf_dora",
+    "lang": "pt-br",
+    "speed": 1.05,
+    "gap_beat": 0.19,
+    "gap_first": 0.32,
+    "say": {
+      "ReOS": "Ré Ó Ésse",
+      "SwiftUI": "Suíft iu ai",
+      "iPhone": "aifone",
+      "Codex": "Códex"
+    }
+  },
+  "music": {
+    "style": "soft",
+    "level": -33,
+    "bpm": 83,
+    "duck_db": -5
+  },
+  "sfx": false,
+  "max_hold": 2.65,
+  "beats": [
+    {
+      "lines": [
+        "Como transformar um gesto do iPhone em um fluxo _testado_?"
+      ],
+      "shots": [
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">iOS • documentação visual</div><div style=\"font-size:96px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">ReOS</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">Da interface ao código.</div><div style=\"display:flex;justify-content:center;align-items:center;gap:36px;padding:10px 0 20px\"><div style=\"text-align:center\"><div style=\"width:91px;height:142px;position:relative;margin:0 auto 6px;overflow:hidden;border:3px solid #86c0b7;border-radius:20px;background:linear-gradient(35deg,#0a2d33,#3b6968)\"><div style=\"width:32px;height:5px;background:#0b2229;margin:5px auto;border-radius:5px\"></div><div style=\"position:absolute;bottom:0;left:0;right:0;height:28%;background:linear-gradient(145deg,#529787,#194b4b);border-radius:18px 18px 0 0;border:1px solid #80ccba\"><div style=\"width:26px;height:3px;background:#e0faf3;margin:8px auto;border-radius:3px\"></div></div></div><b style=\"font:600 19px monospace;color:#b6f8e5\">S03</b></div><b style=\"font-size:48px;color:#a3f4dc\">→</b><div style=\"text-align:center\"><div style=\"width:91px;height:142px;position:relative;margin:0 auto 6px;overflow:hidden;border:3px solid #86c0b7;border-radius:20px;background:linear-gradient(35deg,#0a2d33,#3b6968)\"><div style=\"width:32px;height:5px;background:#0b2229;margin:5px auto;border-radius:5px\"></div><div style=\"position:absolute;bottom:0;left:0;right:0;height:87%;background:linear-gradient(145deg,#529787,#194b4b);border-radius:18px 18px 0 0;border:1px solid #80ccba\"><div style=\"width:26px;height:3px;background:#e0faf3;margin:8px auto;border-radius:3px\"></div></div></div><b style=\"font:600 19px monospace;color:#b6f8e5\">S04</b></div></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">01</b><span style=\"font-size:31px;color:#e6f6f5\">Observe</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">02</b><span style=\"font-size:31px;color:#e6f6f5\">Implemente</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">03</b><span style=\"font-size:31px;color:#e6f6f5\">Valide</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">Exemplo</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">Arraste o painel</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">Observe a reação da interface.</div><div style=\"display:flex;justify-content:center;align-items:center;gap:36px;padding:10px 0 20px\"><div style=\"text-align:center\"><div style=\"width:91px;height:142px;position:relative;margin:0 auto 6px;overflow:hidden;border:3px solid #86c0b7;border-radius:20px;background:linear-gradient(35deg,#0a2d33,#3b6968)\"><div style=\"width:32px;height:5px;background:#0b2229;margin:5px auto;border-radius:5px\"></div><div style=\"position:absolute;bottom:0;left:0;right:0;height:28%;background:linear-gradient(145deg,#529787,#194b4b);border-radius:18px 18px 0 0;border:1px solid #80ccba\"><div style=\"width:26px;height:3px;background:#e0faf3;margin:8px auto;border-radius:3px\"></div></div></div><b style=\"font:600 19px monospace;color:#b6f8e5\">S03</b></div><b style=\"font-size:48px;color:#a3f4dc\">→</b><div style=\"text-align:center\"><div style=\"width:91px;height:142px;position:relative;margin:0 auto 6px;overflow:hidden;border:3px solid #86c0b7;border-radius:20px;background:linear-gradient(35deg,#0a2d33,#3b6968)\"><div style=\"width:32px;height:5px;background:#0b2229;margin:5px auto;border-radius:5px\"></div><div style=\"position:absolute;bottom:0;left:0;right:0;height:87%;background:linear-gradient(145deg,#529787,#194b4b);border-radius:18px 18px 0 0;border:1px solid #80ccba\"><div style=\"width:26px;height:3px;background:#e0faf3;margin:8px auto;border-radius:3px\"></div></div></div><b style=\"font:600 19px monospace;color:#b6f8e5\">S04</b></div></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">AÇÃO</b><span style=\"font-size:31px;color:#e6f6f5\">Deslizar para cima</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">UI</b><span style=\"font-size:31px;color:#e6f6f5\">Painel expandido</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "at": "word:gesto+0.45",
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "O ReOS registra _telas_, gestos e estados da interface."
+      ],
+      "shots": [
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">01 / Captura</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">Observe o app</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">Agent Device percorre o fluxo.</div><div style=\"display:flex;justify-content:center;align-items:center;gap:36px;padding:10px 0 20px\"><div style=\"text-align:center\"><div style=\"width:91px;height:142px;position:relative;margin:0 auto 6px;overflow:hidden;border:3px solid #86c0b7;border-radius:20px;background:linear-gradient(35deg,#0a2d33,#3b6968)\"><div style=\"width:32px;height:5px;background:#0b2229;margin:5px auto;border-radius:5px\"></div><div style=\"position:absolute;bottom:0;left:0;right:0;height:28%;background:linear-gradient(145deg,#529787,#194b4b);border-radius:18px 18px 0 0;border:1px solid #80ccba\"><div style=\"width:26px;height:3px;background:#e0faf3;margin:8px auto;border-radius:3px\"></div></div></div><b style=\"font:600 19px monospace;color:#b6f8e5\">S03</b></div><b style=\"font-size:48px;color:#a3f4dc\">→</b><div style=\"text-align:center\"><div style=\"width:91px;height:142px;position:relative;margin:0 auto 6px;overflow:hidden;border:3px solid #86c0b7;border-radius:20px;background:linear-gradient(35deg,#0a2d33,#3b6968)\"><div style=\"width:32px;height:5px;background:#0b2229;margin:5px auto;border-radius:5px\"></div><div style=\"position:absolute;bottom:0;left:0;right:0;height:87%;background:linear-gradient(145deg,#529787,#194b4b);border-radius:18px 18px 0 0;border:1px solid #80ccba\"><div style=\"width:26px;height:3px;background:#e0faf3;margin:8px auto;border-radius:3px\"></div></div></div><b style=\"font:600 19px monospace;color:#b6f8e5\">S04</b></div></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">S03</b><span style=\"font-size:31px;color:#e6f6f5\">Painel recolhido</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">S04</b><span style=\"font-size:31px;color:#e6f6f5\">Painel expandido</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">01 / Captura</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">Vincule a evidência</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">TouchBridge detalha o mesmo estado.</div><div style=\"display:flex;justify-content:center;align-items:center;gap:36px;padding:10px 0 20px\"><div style=\"text-align:center\"><div style=\"width:91px;height:142px;position:relative;margin:0 auto 6px;overflow:hidden;border:3px solid #86c0b7;border-radius:20px;background:linear-gradient(35deg,#0a2d33,#3b6968)\"><div style=\"width:32px;height:5px;background:#0b2229;margin:5px auto;border-radius:5px\"></div><div style=\"position:absolute;bottom:0;left:0;right:0;height:28%;background:linear-gradient(145deg,#529787,#194b4b);border-radius:18px 18px 0 0;border:1px solid #80ccba\"><div style=\"width:26px;height:3px;background:#e0faf3;margin:8px auto;border-radius:3px\"></div></div></div><b style=\"font:600 19px monospace;color:#b6f8e5\">S03</b></div><b style=\"font-size:48px;color:#a3f4dc\">→</b><div style=\"text-align:center\"><div style=\"width:91px;height:142px;position:relative;margin:0 auto 6px;overflow:hidden;border:3px solid #86c0b7;border-radius:20px;background:linear-gradient(35deg,#0a2d33,#3b6968)\"><div style=\"width:32px;height:5px;background:#0b2229;margin:5px auto;border-radius:5px\"></div><div style=\"position:absolute;bottom:0;left:0;right:0;height:87%;background:linear-gradient(145deg,#529787,#194b4b);border-radius:18px 18px 0 0;border:1px solid #80ccba\"><div style=\"width:26px;height:3px;background:#e0faf3;margin:8px auto;border-radius:3px\"></div></div></div><b style=\"font:600 19px monospace;color:#b6f8e5\">S04</b></div></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">S04</b><span style=\"font-size:31px;color:#e6f6f5\">Screenshot</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">S04</b><span style=\"font-size:31px;color:#e6f6f5\">Acessibilidade</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "at": "word:gestos",
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "Cada evidência alimenta um _requisito_ com o mesmo identificador."
+      ],
+      "shots": [
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">02 / Especificação</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">Da captura ao requisito</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">Replica descreve a ação e o resultado.</div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">REF</b><span style=\"font-size:31px;color:#e6f6f5\">Registro do gesto</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">R-21</b><span style=\"font-size:31px;color:#e6f6f5\">Subir deve expandir</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">02 / Especificação</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">O requisito segue</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">A mesma referência orienta o código.</div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">R-21</b><span style=\"font-size:31px;color:#e6f6f5\">Gesto e estado esperado</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">SAÍDA</b><span style=\"font-size:31px;color:#e6f6f5\">Ficha para a implementação</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "at": "word:com",
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "O agente implementa o comportamento em _SwiftUI_, com vidro nativo."
+      ],
+      "shots": [
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">03 / Implementação</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">Uma view nativa</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">Recreate Mobile UI + Build iOS Apps</div><div style=\"display:flex;gap:9px;padding:6px 0 22px;align-items:center\"><span style=\"border:1px solid #548780;background:#1f544e;padding:12px 13px;border-radius:18px;color:#effff9;font:600 20px Arial,sans-serif\">SwiftUI</span><span style=\"border:1px solid #548780;background:#1f544e;padding:12px 13px;border-radius:18px;color:#effff9;font:600 20px Arial,sans-serif\">View</span><span style=\"border:1px solid #548780;background:#1f544e;padding:12px 13px;border-radius:18px;color:#effff9;font:600 20px Arial,sans-serif\">Estado + gesto</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">R-21</b><span style=\"font-size:31px;color:#e6f6f5\">FlightPanel.swift</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">UI</b><span style=\"font-size:31px;color:#e6f6f5\">Estado • gesto • transição</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">03 / Implementação</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">Liquid Glass</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">Vidro nos controles que precisam dele.</div><div style=\"display:flex;gap:9px;padding:6px 0 22px;align-items:center\"><span style=\"border:1px solid #548780;background:#1f544e;padding:12px 13px;border-radius:18px;color:#effff9;font:600 20px Arial,sans-serif\">Material do sistema</span><span style=\"border:1px solid #548780;background:#1f544e;padding:12px 13px;border-radius:18px;color:#effff9;font:600 20px Arial,sans-serif\">Liquid Glass</span><span style=\"border:1px solid #548780;background:#1f544e;padding:12px 13px;border-radius:18px;color:#effff9;font:600 20px Arial,sans-serif\">Controles</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">SDK</b><span style=\"font-size:31px;color:#e6f6f5\">Componentes nativos de SwiftUI</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">UI</b><span style=\"font-size:31px;color:#e6f6f5\">Controles sobre o conteúdo</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "at": "word:com",
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "Depois, o projeto roda no simulador e o _teste_ repete o gesto."
+      ],
+      "shots": [
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">04 / Verificação</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">Execute o projeto</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">MobileBuildMCP liga o build ao caso.</div><div style=\"display:flex;gap:12px;padding:6px 0 22px;align-items:center\"><span style=\"border:1px solid #548780;background:#1f544e;padding:13px 16px;border-radius:9px;color:#effff9;font:600 20px monospace\">S03</span><b style=\"color:#91e9d4\">→</b><span style=\"border:1px solid #548780;background:#1f544e;padding:13px 16px;border-radius:9px;color:#effff9;font:600 20px monospace\">Deslizar</span><b style=\"color:#91e9d4\">→</b><span style=\"border:1px solid #548780;background:#1f544e;padding:13px 16px;border-radius:9px;color:#effff9;font:600 20px monospace\">S04</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">RUN</b><span style=\"font-size:31px;color:#e6f6f5\">Inicializar o Simulator</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">R-21</b><span style=\"font-size:31px;color:#e6f6f5\">Abrir o painel</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">04 / Verificação</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">Repita o gesto</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">O caso verifica o estado final.</div><div style=\"display:flex;gap:12px;padding:6px 0 22px;align-items:center\"><span style=\"border:1px solid #548780;background:#1f544e;padding:13px 16px;border-radius:9px;color:#effff9;font:600 20px monospace\">S03</span><b style=\"color:#91e9d4\">→</b><span style=\"border:1px solid #548780;background:#1f544e;padding:13px 16px;border-radius:9px;color:#effff9;font:600 20px monospace\">Deslizar</span><b style=\"color:#91e9d4\">→</b><span style=\"border:1px solid #548780;background:#1f544e;padding:13px 16px;border-radius:9px;color:#effff9;font:600 20px monospace\">S04</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">R-21</b><span style=\"font-size:31px;color:#e6f6f5\">Deslizar para cima</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">QA</b><span style=\"font-size:31px;color:#e6f6f5\">Painel expandido</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "at": "word:teste",
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "Se falhar, a mesma ficha volta para _correção_ e reteste."
+      ],
+      "shots": [
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">04 / Verificação</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">Encontre a diferença</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">O teste aponta o estado que divergiu.</div><div style=\"display:flex;gap:12px;padding:6px 0 22px;align-items:center\"><span style=\"border:1px solid #548780;background:#1f544e;padding:13px 16px;border-radius:9px;color:#effff9;font:600 20px monospace\">S03</span><b style=\"color:#91e9d4\">→</b><span style=\"border:1px solid #548780;background:#1f544e;padding:13px 16px;border-radius:9px;color:#effff9;font:600 20px monospace\">Deslizar</span><b style=\"color:#91e9d4\">→</b><span style=\"border:1px solid #548780;background:#1f544e;padding:13px 16px;border-radius:9px;color:#effff9;font:600 20px monospace\">S04</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">R-21</b><span style=\"font-size:31px;color:#e6f6f5\">Painel parou aberto pela metade</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">04 / Verificação</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">Corrija e repita</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">Mesmo requisito, nova execução.</div><div style=\"display:flex;gap:12px;padding:6px 0 22px;align-items:center\"><span style=\"border:1px solid #548780;background:#1f544e;padding:13px 16px;border-radius:9px;color:#effff9;font:600 20px monospace\">S03</span><b style=\"color:#91e9d4\">→</b><span style=\"border:1px solid #548780;background:#1f544e;padding:13px 16px;border-radius:9px;color:#effff9;font:600 20px monospace\">Deslizar</span><b style=\"color:#91e9d4\">→</b><span style=\"border:1px solid #548780;background:#1f544e;padding:13px 16px;border-radius:9px;color:#effff9;font:600 20px monospace\">S04</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">R-21</b><span style=\"font-size:31px;color:#e6f6f5\">Ajustar o estado do painel</span></div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">QA</b><span style=\"font-size:31px;color:#e6f6f5\">Reexecutar o caso</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "at": "word:correção",
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "Abra o _guia_ do ReOS e comece com um fluxo."
+      ],
+      "shots": [
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">Documentação</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">Comece pelo guia</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">Instalação, captura e um exemplo completo.</div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">GUIA</b><span style=\"font-size:31px;color:#e6f6f5\">Passo a passo</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"box-sizing:border-box;width:820px;background:linear-gradient(145deg,#133738,#091e25 70%);border:2px solid #36635d;padding:44px 48px 38px;border-radius:28px;font-family:Arial,sans-serif;text-align:left;color:#f4fffd;box-shadow:0 20px 60px #040c13\"><div style=\"font:700 21px monospace;letter-spacing:3px;text-transform:uppercase;color:#9bf6db\">ReOS • para Codex</div><div style=\"font-size:64px;font-weight:750;line-height:0.98;letter-spacing:-2px;margin:23px 0 18px\">Seu primeiro fluxo</div><div style=\"font-size:32px;line-height:1.26;color:#c0d3d4;margin-bottom:23px\">Escolha uma tela. Registre um gesto.</div><div style=\"display:flex;align-items:center;gap:20px;border-top:1px solid #26464a;padding:19px 0;line-height:1.12\"><b style=\"font:700 19px monospace;color:#9bf6db;min-width:64px\">COMECE</b><span style=\"font-size:31px;color:#e6f6f5\">Guia no GitHub</span></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px\"><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Captura</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">Especificação</span><span style=\"padding-top:7px;border-top:3px solid #365957;font:600 17px Arial,sans-serif;color:#adbfbe\">SwiftUI</span><span style=\"padding-top:7px;border-top:3px solid #92f4d1;font:600 17px Arial,sans-serif;color:#b6f8e5\">Teste</span></div></div>",
+          "scale": 1,
+          "fit": true,
+          "push": 1.032,
+          "at": "word:comece",
+          "y": 870,
+          "pop": false,
+          "exit": "cut"
+        }
+      ]
+    }
+  ],
+  "fx": false
+}
