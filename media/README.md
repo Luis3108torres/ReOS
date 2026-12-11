@@ -1,16 +1,17 @@
-# ReOS em vídeo
+# ReOS in 25 seconds
 
-Vídeo vertical em português do Brasil sobre o percurso de um gesto no iPhone da captura ao reteste em SwiftUI.
+This vertical explainer follows an iPhone gesture from capture to a reproducible SwiftUI test. It has Brazilian Portuguese narration and captions. The English subtitle track can be opened alongside the MP4 in a local player that accepts WebVTT.
 
-- [Assistir ou baixar o MP4](ReOS-Vertical.mp4)
-- [Roteiro editável do Beatreel](ReOS-Vertical.json)
-- [Exemplo usado no vídeo](../docs/exemplo.md)
+- [Original video](ReOS-Vertical.mp4)
+- [English subtitle track](ReOS-Vertical.en.vtt)
+- [Editable Beatreel script](ReOS-Vertical.json)
+- [Worked example](../docs/example.md) · [Exemplo em português](../docs/exemplo.md)
 
-O roteiro usa a voz Dora, legendas sincronizadas e cenas animadas. Para renderizar outra edição, use o Beatreel com seu ambiente de render preparado.
+To render an edit, use a configured Beatreel installation:
 
 ```bash
-./beatreel board /caminho/para/ReOS-Vertical.json
-./beatreel make /caminho/para/ReOS-Vertical.json
+./beatreel board /path/to/ReOS-Vertical.json
+./beatreel make /path/to/ReOS-Vertical.json
 ```
 
 [Beatreel](https://github.com/anand-reddi/Beatreel)

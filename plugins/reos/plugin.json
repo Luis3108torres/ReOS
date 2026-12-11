@@ -1,10 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "author": {
-    "email": "torresfamilia5010@gmail.com",
     "name": "Luis Felipe FT"
   },
-  "description": "Analise de fora para dentro apps iOS e implemente fluxos observ\u00e1veis em SwiftUI com Liquid Glass. Inclui captura, especifica\u00e7\u00e3o, implementa\u00e7\u00e3o e QA.",
+  "description": "Analise de fora para dentro apps iOS e implemente fluxos observáveis em SwiftUI com Liquid Glass. Inclui captura, especificação, implementação e QA.",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -12,10 +11,10 @@
           "Interactive"
         ],
         "category": "Developer Tools",
-        "defaultPrompt": "Use a skill reos para auditar um app iOS na vers\u00e3o atual da App Store e implementar os fluxos observ\u00e1veis em SwiftUI com Liquid Glass nativo.",
+        "defaultPrompt": "Use a skill reos para auditar um app iOS na versão atual da App Store e implementar os fluxos observáveis em SwiftUI com Liquid Glass nativo.",
         "developerName": "Luis Felipe FT",
         "displayName": "ReOS",
-        "longDescription": "Analise telas, gestos e fluxos da vers\u00e3o dispon\u00edvel na App Store e entregue um projeto SwiftUI com Liquid Glass nativo, evid\u00eancias, build e testes. A captura ao vivo e a compila\u00e7\u00e3o usam um Mac com Xcode.",
+        "longDescription": "Analise telas, gestos e fluxos da versão disponível na App Store e entregue um projeto SwiftUI com Liquid Glass nativo, evidências, build e testes. A captura ao vivo e a compilação usam um Mac com Xcode.",
         "shortDescription": "Auditoria iOS e SwiftUI"
       }
     }

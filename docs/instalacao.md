@@ -4,7 +4,7 @@
 
 ## 1. Adicione o catálogo ao Codex
 
-No Mac, use uma conta GitHub com acesso a este repositório privado. Na raiz da cópia local:
+No Mac, baixe o repositório e adicione o catálogo local ao Codex:
 
 ```bash
 git clone https://github.com/Luis3108torres/ReOS.git

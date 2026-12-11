@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Aprenda a capturar, implementar e testar um fluxo iOS com o ReOS.">
-  <title>ReOS · Guia de campo para iOS</title>
+  <meta name="description" content="Capture, implement and test an iOS interaction with ReOS.">
+  <title>ReOS · iOS interaction guide</title>
   <style>
     :root { color-scheme: light; --canvas:#f5f9f7; --surface:#fff; --ink:#102b2c; --muted:#3f5759; --line:#c9dcd7; --accent:#046350; --dark:#092e2c; --mint:#a7f3d9; }
     * { box-sizing:border-box; }
@@ -57,14 +57,15 @@
   </style>
 </head>
 <body>
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <a class="skip" href="#conteudo">Skip to content</a>
   <header>
     <div class="wrap">
       <a class="brand" href="#conteudo">ReOS</a>
-      <nav aria-label="Documentação">
-        <a href="instalacao.md">Instalação</a>
-        <a href="#etapas">Como funciona</a>
-        <a href="../media/README.md">Vídeo</a>
+      <nav aria-label="Documentation">
+        <a href="install.md">Install</a>
+        <a href="#etapas">Workflow</a>
+        <a href="../media/README.md">Video</a>
+        <a href="pt.html" lang="pt-BR">Português</a>
       </nav>
     </div>
   </header>
@@ -72,41 +73,41 @@
     <section class="intro" aria-labelledby="titulo">
       <div>
         <div class="category">iOS / SwiftUI</div>
-        <h1 id="titulo">Da tela ao fluxo testado.</h1>
-        <p>Observe o comportamento de um app iOS. Transforme telas, gestos e estados em requisitos para um projeto nativo em SwiftUI.</p>
+        <h1 id="titulo">From iPhone gesture to tested flow.</h1>
+        <p>Record how an iOS interaction behaves. Turn its screens, gestures and states into requirements for a native SwiftUI project.</p>
         <div class="actions">
-          <a href="instalacao.md">Instalar no Codex</a>
-          <a href="fluxo.md">Ler o passo a passo</a>
+          <a href="install.md">Install in Codex</a>
+          <a href="workflow.md">Read the guide</a>
         </div>
       </div>
       <aside class="example" aria-labelledby="painel">
-        <div class="category">EXEMPLO · F01</div>
-        <h2 id="painel">Um gesto, dois estados.</h2>
+        <div class="category">EXAMPLE · F01</div>
+        <h2 id="painel">One gesture, two states.</h2>
         <dl>
-          <div><dt>S03</dt><dd>Painel recolhido</dd></div>
-          <div><dt>Gesto</dt><dd>Deslizar para cima</dd></div>
-          <div><dt>S04</dt><dd>Painel expandido</dd></div>
+          <div><dt>S03</dt><dd>Panel collapsed</dd></div>
+          <div><dt>Gesture</dt><dd>Swipe up</dd></div>
+          <div><dt>S04</dt><dd>Panel expanded</dd></div>
         </dl>
-        <a href="exemplo.md">Acompanhar o exemplo completo</a>
+        <a href="example.md">Follow the full example</a>
       </aside>
     </section>
     <section class="flow" id="etapas" aria-labelledby="titulo-etapas">
-      <h2 id="titulo-etapas">Como o ReOS trabalha</h2>
+      <h2 id="titulo-etapas">How ReOS works</h2>
       <ol>
-        <li><h3>Observe</h3><p>Registre a tela, o gesto e o estado que aparece em seguida.</p></li>
-        <li><h3>Especifique</h3><p>Vincule as capturas ao requisito, à rota e ao estado esperado.</p></li>
-        <li><h3>Implemente</h3><p>Construa o fluxo em SwiftUI com controles nativos e dados de teste.</p></li>
-        <li><h3>Valide</h3><p>Repita o gesto no Simulator e verifique o estado final.</p></li>
+        <li><h3>Observe</h3><p>Record the screen, the gesture and its resulting state.</p></li>
+        <li><h3>Specify</h3><p>Link captures to the requirement, route and expected state.</p></li>
+        <li><h3>Build</h3><p>Build the SwiftUI flow with native controls and test data.</p></li>
+        <li><h3>Verify</h3><p>Repeat the gesture in Simulator and check the final state.</p></li>
       </ol>
     </section>
     <section class="start" aria-labelledby="titulo-prompt">
-      <h2 id="titulo-prompt">Peça um fluxo ao Codex</h2>
-      <pre><code>Use o ReOS para documentar o gesto que expande um painel.
-Registre a tela antes e depois e escreva um plano para implementar
-e testar esse fluxo no meu projeto SwiftUI.</code></pre>
-      <p><a href="../plugins/reos/skills/reos/references/inventario.md">Consultar o inventário de skills</a></p>
+      <h2 id="titulo-prompt">Ask Codex for a flow</h2>
+      <pre><code>Use ReOS to document a swipe that expands a panel.
+Record the screen before and after, then outline how to build
+and test that interaction in SwiftUI.</code></pre>
+      <p><a href="../plugins/reos/skills/reos/references/inventario.md">Browse the skill inventory</a></p>
     </section>
   </main>
-  <footer class="wrap">ReOS 1.0.0 · <a href="https://rea.tools/">Referência editorial REA</a></footer>
+  <footer class="wrap">ReOS 1.0.0 · <a href="https://rea.tools/">Editorial reference: REA</a></footer>
 </body>
 </html>

@@ -2,7 +2,7 @@
 
 [Voltar ao passo a passo](fluxo.md)
 
-Este cenário usa um app de demonstração. O objetivo é implementar um painel que passa de recolhido a expandido com um gesto para cima.
+Este cenário usa um app de demonstração. O [exemplo SwiftUI com teste de interface](../examples/FlightPanel/) pode ser aberto em um projeto Xcode. O objetivo é implementar um painel que passa de recolhido a expandido com um gesto para cima.
 
 | Registro | Conteúdo |
 | --- | --- |

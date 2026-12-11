@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:03.339
+How do you turn an iPhone gesture into a tested flow?
+
+00:00:03.529 --> 00:00:06.919
+ReOS records screens, gestures and interface states.
+
+00:00:07.109 --> 00:00:10.749
+Evidence and requirements are linked by the same ID.
+
+00:00:10.939 --> 00:00:14.604
+The agent builds the behavior in SwiftUI with native Liquid Glass.
+
+00:00:14.794 --> 00:00:18.308
+Run the project in Simulator and repeat the gesture in a test.
+
+00:00:18.498 --> 00:00:21.478
+If it fails, correct the same requirement and run the test again.
+
+00:00:21.668 --> 00:00:24.132
+Open the ReOS guide and start with one interaction.
