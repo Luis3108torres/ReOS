@@ -36,3 +36,7 @@ For third-party references, study observable behavior and design your own layout
 [ReOS 1.0.0](plugins/reos/) contains 29 skills, their supporting references and configuration for three local MCP servers. The [Portuguese skill inventory](plugins/reos/skills/reos/references/inventario.md) and [handoff contract](plugins/reos/skills/reos/references/integracao.md) cover the full package. Upstream revisions and attribution are recorded in [SOURCES.json](plugins/reos/SOURCES.json) and [third-party notices](plugins/reos/notices/).
 
 For project feedback or installation problems, use [GitHub Issues](https://github.com/Luis3108torres/ReOS/issues). Use the [security reporting instructions](SECURITY.md) for sensitive reports.
+
+## License
+
+Original ReOS material is available under the [MIT License](LICENSE). Bundled third-party material retains its [upstream licenses and notices](plugins/reos/notices/).

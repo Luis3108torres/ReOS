@@ -28,5 +28,7 @@
     "mobile-qa"
   ],
   "name": "reos",
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "license": "MIT",
+  "repository": "https://github.com/Luis3108torres/ReOS"
 }

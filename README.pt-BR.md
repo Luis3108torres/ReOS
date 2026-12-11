@@ -32,3 +32,7 @@ Em apps próprios ou com autorização, compare também a fidelidade visual. Em 
 - O [plugin ReOS 1.0.0](plugins/reos/) reúne os manifestos, as 29 skills, referências e configurações MCP.
 - O [inventário](plugins/reos/skills/reos/references/inventario.md) descreve os módulos e o [contrato de integração](plugins/reos/skills/reos/references/integracao.md) define como passam evidências entre etapas.
 - [Fontes e versões](plugins/reos/SOURCES.json) e [avisos de terceiros](plugins/reos/notices/) acompanham a distribuição do plugin.
+
+## Licença
+
+O material original do ReOS está sob a [licença MIT](LICENSE). Os componentes de terceiros mantêm as [licenças e avisos das fontes](plugins/reos/notices/).
