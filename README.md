@@ -30,9 +30,3 @@ Em apps próprios ou com autorização, compare também a fidelidade visual. Em 
 - O [plugin ReOS 1.0.0](plugins/reos/) reúne os manifestos, as 29 skills, referências e configurações MCP.
 - O [inventário](plugins/reos/skills/reos/references/inventario.md) descreve os módulos e o [contrato de integração](plugins/reos/skills/reos/references/integracao.md) define como passam evidências entre etapas.
 - [Fontes e versões](plugins/reos/SOURCES.json) e [avisos de terceiros](plugins/reos/notices/) acompanham a distribuição do plugin.
-
-## Página visual
-
-Abra [docs/index.html](docs/index.html) no navegador a partir da cópia local. A página usa o [REA original](https://rea.tools/) como referência editorial para o índice, o início rápido e os exemplos.
-
-[![Prévia da página visual do ReOS](docs/reos-preview.webp)](docs/index.html)
